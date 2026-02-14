@@ -15,7 +15,7 @@ public class Main {
         BIRTH_YEAR = 2009
 
         System.out.println("my name is" + name) ;
-        System.out.println("I am"+ age + year old);
+        System.out.println("I am"+ age + years old);
         System.out.println(" am i male?" + male);
 
         final int CURRENYEAR = 2026;
